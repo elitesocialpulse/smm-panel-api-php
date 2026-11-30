@@ -1,11 +1,11 @@
 # Elitesocialpulse SMM Panel API — PHP client
 
-A small, dependency-free PHP client for the [Elitesocialpulse](https://elitesocialpulse.com) SMM panel API.
+A small, dependency-free PHP client for the [Elitesocialpulse](https://elitesocialpulse.com/?utm_source=github&utm_medium=readme&utm_campaign=php_client) SMM panel API.
 
 The API follows the standard SMM panel **v2** format: one POST endpoint, your API key, an `action` parameter and JSON responses. This library wraps every action in a typed method, handles errors and keeps your integration code short.
 
-- Full API documentation: **https://elitesocialpulse.com/api**
-- Get an API key: [create a free account](https://elitesocialpulse.com/signup), then open the Account page.
+- Full API documentation: **[elitesocialpulse.com/api](https://elitesocialpulse.com/api?utm_source=github&utm_medium=readme&utm_campaign=php_client)**
+- Get an API key: [create a free account](https://elitesocialpulse.com/signup?utm_source=github&utm_medium=readme&utm_campaign=php_client), then open the Account page.
 
 ## Requirements
 
@@ -81,7 +81,7 @@ $api->add($serviceId, 'https://www.linkedin.com/feed/update/urn:li:activity:...'
 ]);
 ```
 
-See the [API documentation](https://elitesocialpulse.com/api) for the parameters each service type expects.
+See the [API documentation](https://elitesocialpulse.com/api?utm_source=github&utm_medium=readme&utm_campaign=php_client) for the parameters each service type expects.
 
 ## Errors
 
@@ -97,7 +97,7 @@ See the [API documentation](https://elitesocialpulse.com/api) for the parameters
 
 ## Using a panel script instead of code?
 
-Most SMM panel scripts, including Perfect Panel, can add Elitesocialpulse as a provider without any code: add `https://elitesocialpulse.com/api/v2` and your API key in the providers section. The [API documentation](https://elitesocialpulse.com/api) explains the steps.
+Most SMM panel scripts, including Perfect Panel, can add Elitesocialpulse as a provider without any code: add `https://elitesocialpulse.com/api/v2` and your API key in the providers section. The [API documentation](https://elitesocialpulse.com/api?utm_source=github&utm_medium=readme&utm_campaign=php_client) explains the steps.
 
 ## License
 
