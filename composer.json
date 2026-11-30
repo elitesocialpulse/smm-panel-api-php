@@ -1,0 +1,28 @@
+{
+    "name": "elitesocialpulse/smm-panel-api",
+    "description": "PHP client for the Elitesocialpulse SMM panel API (standard v2 format): services, orders, status, refills, cancels and balance.",
+    "type": "library",
+    "keywords": ["smm panel", "smm panel api", "smm api", "reseller", "perfect panel", "api client"],
+    "homepage": "https://elitesocialpulse.com/api",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Elitesocialpulse",
+            "homepage": "https://elitesocialpulse.com"
+        }
+    ],
+    "support": {
+        "docs": "https://elitesocialpulse.com/api",
+        "issues": "https://github.com/elitesocialpulse/smm-panel-api-php/issues"
+    },
+    "require": {
+        "php": ">=7.4",
+        "ext-curl": "*",
+        "ext-json": "*"
+    },
+    "autoload": {
+        "psr-4": {
+            "Elitesocialpulse\\SmmApi\\": "src/"
+        }
+    }
+}
